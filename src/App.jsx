@@ -1,0 +1,18 @@
+import TopHeader from './components/header/TopHeader'
+import BottomHeader from './components/header/BottomHeader'
+
+
+function App() {
+ 
+
+  return (
+    <>
+      <header>
+        <TopHeader />
+        <BottomHeader />
+      </header>
+    </>
+  )
+}
+
+export default App
