@@ -1,6 +1,6 @@
 import TopHeader from './components/header/TopHeader'
 import BottomHeader from './components/header/BottomHeader'
-
+import Home from './pages/Home/Home'
 
 function App() {
  
@@ -11,6 +11,8 @@ function App() {
         <TopHeader />
         <BottomHeader />
       </header>
+
+      <Home />
     </>
   )
 }
