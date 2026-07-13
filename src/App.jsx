@@ -1,6 +1,8 @@
 import TopHeader from './components/header/TopHeader'
 import BottomHeader from './components/header/BottomHeader'
 import Home from './pages/Home/Home'
+import { Route,Routes } from 'react-router-dom'
+import ProductDetails from './pages/ProductDetails'
 
 function App() {
  
@@ -11,8 +13,13 @@ function App() {
         <TopHeader />
         <BottomHeader />
       </header>
+    <Routes>
 
-      <Home />
+      <Route path='/' element={<Home />}></Route>
+      <Route path='/products/:id' element={<ProductDetails />}></Route>
+
+    </Routes>
+      
     </>
   )
 }
