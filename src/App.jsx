@@ -2,7 +2,7 @@ import TopHeader from './components/header/TopHeader'
 import BottomHeader from './components/header/BottomHeader'
 import Home from './pages/Home/Home'
 import { Route,Routes } from 'react-router-dom'
-import ProductDetails from './pages/ProductDetails'
+import ProductDetails from './pages/productDetails/ProductDetails'
 
 function App() {
  
